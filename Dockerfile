@@ -26,7 +26,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 # distroless static: ~2 MiB, no shell, ca-certificates + tzdata included.
 # Root variant: the server binds port 80 for drop-in compatibility with
 # jpetazzo/color. debian13 — the debian12 line is EOL September 2026.
-FROM gcr.io/distroless/static-debian13@sha256:3592aa8171c77482f62bbc4164e6a2d141c6122554ace66e5cc910cadb961ff0
+FROM gcr.io/distroless/static-debian13@sha256:f2ea2709ac8db56323cbd7d014277f32cb572d9ea124b0076f7aafe5980678fe
 
 LABEL org.opencontainers.image.title="color" \
       org.opencontainers.image.description="Tiny web server for colorful Kubernetes demos: page color comes from the Deployment name" \
